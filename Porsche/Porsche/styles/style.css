@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Prosto+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Prosto+One&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header {}
+
+.header__nav {
+    background: #141414;
+}
+
+.header__nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header__logo {}
+
+.header__list {
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+
+.header__item {}
+
+.header__link {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #F0F0F0;
+    text-decoration: none;
+}
+
+.content {
+    background: url(../images/bg.png) no-repeat center center/cover;
+    height: 747px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__title {
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 140px;
+    line-height: 100%;
+    color: #B31D1E;
+}
+
+.header__button {
+    font-family: "Montserrat";
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 100%;
+    color: #141414;
+    background: #ec6d04;
+    padding: 18px 93px;
+    border-radius: 4px;
+}
+
+.info {
+    background: #141414;
+}
+
+.info .container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 114px;
+}
+
+.infoo {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: center;
+}
+
+.info__title {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    color: #EB3A13;
+}
+
+.info__text {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #F0F0F0;
+
+}
+
+.images {
+    background: #141414;
+
+}
+
+.images__title {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    color: #EB3A13;
+    padding: 164px 0 30px;
+}
+
+.img {
+    display: flex;
+    gap: 30px;
+}
+
+.image3 {
+    padding: 30px 0 0;
+}
+
+.info2 {
+    background: #141414;
+}
+
+.container {}
+
+.info2__title {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    color: #EB3A13;
+    padding: 180px 0 30px 0;
+}
+
+.info2__text {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #F0F0F0;
+}
+
+.imagee {
+    background: #141414;
+}
+
+.img11 {
+    padding: 152px 0 120px 0;
+}
+
+.footer {
+    background: #1F1F1F;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__box1 {}
+
+.footer__form {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    margin: 30px 0 0;
+}
+
+.footer__input {
+    background: #1F1F1F;
+    padding: 8px;
+    font-size: 14px;
+    font-family: "Fustat";
+    font-weight: 500;
+    color: #F0F0F0;
+    border-right: #FFF;
+
+}
+
+.footer__button {
+    font-size: 14px;
+    font-family: "Montserrat";
+    font-weight: 600;
+    color: #F0F0F0;
+    background: #ec6d04;
+    height: 36px;
+    margin: 30px 0 62px 0;
+    
+}
+
+.box {
+    display: flex;
+    gap: 68px;
+
+}
+
+.footer__box2 {}
+
+.footer__title {
+     font-size: 16px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    color: #F0F0F0;
+    margin: 38px 0 30px;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    list-style: none;
+    margin-bottom: 64px;
+}
+
+.footer__item {}
+
+.footer__link {
+     font-size: 14px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    color: #F0F0F0;
+    text-decoration: none;
+}
